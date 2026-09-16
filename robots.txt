@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://inbrief.co.kr/sitemap.xml
